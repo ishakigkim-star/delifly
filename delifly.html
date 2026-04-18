@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delifly – Livraison Express Premium à Marrakech</title>
+<meta name="description" content="Delifly : livraison rapide et premium à Marrakech. Coursier express, livraison hôtels, riads, aéroport, restaurants. Disponible 7j/7. Appelez ou WhatsApp maintenant.">
+<meta name="keywords" content="livraison Marrakech, coursier Marrakech, livraison express Marrakech, livraison hôtel Marrakech, transport colis Marrakech, Delifly Marrakech, livraison rapide Marrakech, coursier urgence Marrakech">
+<meta name="author" content="Delifly">
+<meta property="og:title" content="Delifly – Livraison Express Premium Marrakech">
+<meta property="og:description" content="Livraison rapide, professionnelle et discrète à Marrakech. Hôtels, villas, restaurants, colis, documents.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --deep: #111111;
+    --dark: #1a1a1a;
+    --charcoal: #252525;
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-pale: #F5E8C0;
+    --white: #FAFAF8;
+    --off-white: #F0EDE6;
+    --gray: #888;
+    --light-gray: #ccc;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'DM Sans', sans-serif;
+    --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --radius: 2px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ───── NAVBAR ───── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 5%;
+    background: rgba(10,10,10,0.85);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    transition: var(--transition);
+  }
+  nav.scrolled { padding: 0.9rem 5%; background: rgba(10,10,10,0.97); }
+
+  .logo {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--white);
+    text-decoration: none;
+    display: flex; align-items: center; gap: 0.3rem;
+  }
+  .logo span { color: var(--gold); }
+  .logo-icon {
+    width: 32px; height: 32px;
+    background: var(--gold);
+    border-radius: 50% 50% 50% 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; margin-right: 0.4rem;
+  }
+
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    color: var(--light-gray); font-size: 0.82rem; letter-spacing: 0.1em;
+    text-transform: uppercase; text-decoration: none;
+    transition: color var(--transition);
+    font-weight: 500;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: var(--gold); color: var(--black) !important;
+    padding: 0.55rem 1.4rem; border-radius: var(--radius);
+    font-weight: 600 !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--black) !important; }
+
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); transition: var(--transition); }
+
+  /* ───── HERO ───── */
+  #accueil {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 8rem 5% 5rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 60% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 80% at 100% 0%, rgba(201,168,76,0.05) 0%, transparent 60%),
+      var(--black);
+  }
+  .hero-grid-overlay {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+  }
+
+  .hero-content { position: relative; z-index: 2; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold); font-size: 0.72rem; letter-spacing: 0.15em;
+    text-transform: uppercase; padding: 0.4rem 1rem;
+    border-radius: 20px; margin-bottom: 2rem;
+    animation: fadeUp 0.8s ease both;
+  }
+  .hero-badge::before { content: ''; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse 2s infinite; }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.8rem, 5vw, 4.8rem);
+    font-weight: 700; line-height: 1.1;
+    margin-bottom: 1.5rem;
+    animation: fadeUp 0.8s 0.1s ease both;
+  }
+  .hero-title em { font-style: italic; color: var(--gold); }
+
+  .hero-subtitle {
+    font-size: 1rem; color: var(--gray); line-height: 1.8;
+    max-width: 480px; margin-bottom: 2.5rem;
+    animation: fadeUp 0.8s 0.2s ease both;
+    font-weight: 300; letter-spacing: 0.02em;
+  }
+
+  .hero-btns {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    background: var(--gold); color: var(--black);
+    padding: 0.9rem 1.8rem; border-radius: var(--radius);
+    font-weight: 600; font-size: 0.9rem; text-decoration: none;
+    letter-spacing: 0.03em; transition: var(--transition);
+    border: 2px solid var(--gold);
+  }
+  .btn-primary:hover { background: var(--gold-light); border-color: var(--gold-light); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(201,168,76,0.25); }
+
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    background: transparent; color: var(--white);
+    padding: 0.9rem 1.8rem; border-radius: var(--radius);
+    font-weight: 500; font-size: 0.9rem; text-decoration: none;
+    letter-spacing: 0.03em; transition: var(--transition);
+    border: 2px solid rgba(255,255,255,0.2);
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; gap: 2.5rem; margin-top: 3.5rem;
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+  .stat-item { border-left: 2px solid rgba(201,168,76,0.3); padding-left: 1rem; }
+  .stat-num {
+    font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--gold); line-height: 1;
+  }
+  .stat-label { font-size: 0.75rem; color: var(--gray); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.3rem; }
+
+  /* Hero Visual */
+  .hero-visual {
+    position: relative; z-index: 2; display: flex; align-items: center; justify-content: center;
+    animation: fadeLeft 1s 0.2s ease both;
+  }
+  .hero-visual-inner {
+    position: relative; width: 100%; max-width: 520px;
+  }
+  .hero-main-card {
+    background: var(--charcoal); border: 1px solid rgba(201,168,76,0.15);
+    border-radius: 16px; padding: 2.5rem; position: relative; overflow: hidden;
+  }
+  .hero-main-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .delivery-illustration {
+    width: 100%; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center;
+    background: var(--dark); border-radius: 12px; margin-bottom: 1.5rem;
+    position: relative; overflow: hidden;
+  }
+  .delivery-illustration::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 60% 40%, rgba(201,168,76,0.1) 0%, transparent 70%);
+  }
+
+  /* SVG Illustration */
+  .delivery-svg { width: 85%; height: auto; position: relative; z-index: 1; }
+
+  .tracking-info {
+    display: flex; align-items: center; gap: 1rem;
+    background: var(--dark); border-radius: 10px; padding: 1rem 1.2rem;
+  }
+  .tracking-dot { width: 10px; height: 10px; background: #22c55e; border-radius: 50%; animation: pulse 2s infinite; flex-shrink: 0; }
+  .tracking-text { font-size: 0.82rem; }
+  .tracking-text strong { color: var(--white); display: block; font-size: 0.88rem; }
+  .tracking-text span { color: var(--gray); font-size: 0.77rem; }
+  .tracking-time { margin-left: auto; color: var(--gold); font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; }
+
+  .floating-badge {
+    position: absolute;
+    background: var(--gold); color: var(--black);
+    border-radius: 50px; padding: 0.5rem 1rem;
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em;
+    box-shadow: 0 8px 24px rgba(201,168,76,0.3);
+    animation: float 3s ease-in-out infinite;
+  }
+  .fb-1 { top: -1rem; right: 1rem; }
+  .fb-2 { bottom: 4rem; left: -1.5rem; animation-delay: 1s; }
+
+  /* ───── SECTION BASE ───── */
+  section { padding: 6rem 5%; }
+  .section-label {
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1rem; font-weight: 500;
+  }
+  .section-title {
+    font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700; line-height: 1.15; margin-bottom: 1.2rem;
+  }
+  .section-title em { font-style: italic; color: var(--gold); }
+  .section-sub { color: var(--gray); font-size: 1rem; max-width: 560px; line-height: 1.8; font-weight: 300; }
+  .text-center { text-align: center; }
+  .text-center .section-sub { margin: 0 auto; }
+
+  /* ───── DIVIDER ───── */
+  .divider { width: 100%; height: 1px; background: rgba(255,255,255,0.06); margin: 0; }
+
+  /* ───── SERVICES ───── */
+  #services { background: var(--deep); }
+
+  .services-header {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: end; margin-bottom: 4rem;
+  }
+
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px;
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 12px; overflow: hidden;
+  }
+
+  .service-card {
+    background: var(--deep); padding: 2.2rem 2rem;
+    transition: var(--transition); cursor: default;
+    position: relative; overflow: hidden;
+  }
+  .service-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 0;
+    background: linear-gradient(180deg, rgba(201,168,76,0.06) 0%, transparent 100%);
+    transition: height var(--transition);
+  }
+  .service-card:hover::before { height: 100%; }
+  .service-card:hover { background: var(--charcoal); }
+
+  .service-icon {
+    width: 52px; height: 52px; background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; margin-bottom: 1.2rem;
+    transition: var(--transition);
+  }
+  .service-card:hover .service-icon { background: rgba(201,168,76,0.15); border-color: var(--gold); }
+
+  .service-name {
+    font-family: var(--font-display); font-size: 1.15rem; font-weight: 600;
+    margin-bottom: 0.5rem; color: var(--white);
+  }
+  .service-desc { font-size: 0.83rem; color: var(--gray); line-height: 1.7; }
+
+  /* ───── WHY ───── */
+  #pourquoi { background: var(--black); }
+  .why-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 4rem;
+  }
+  .why-item {
+    padding: 2rem; border: 1px solid rgba(255,255,255,0.06); border-radius: 12px;
+    transition: var(--transition); position: relative;
+  }
+  .why-item::after {
+    content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px;
+    background: var(--gold); transition: width 0.5s ease; border-radius: 0 0 2px 2px;
+  }
+  .why-item:hover::after { width: 100%; }
+  .why-item:hover { border-color: rgba(201,168,76,0.2); background: rgba(201,168,76,0.03); }
+
+  .why-number {
+    font-family: var(--font-display); font-size: 3.5rem; font-weight: 300;
+    color: rgba(201,168,76,0.12); line-height: 1; margin-bottom: 0.5rem;
+    letter-spacing: -0.03em;
+  }
+  .why-title { font-weight: 600; font-size: 1rem; margin-bottom: 0.5rem; color: var(--white); }
+  .why-desc { font-size: 0.83rem; color: var(--gray); line-height: 1.7; }
+
+  /* ───── ZONES ───── */
+  #zones { background: var(--deep); }
+
+  .zones-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+
+  .zones-map-placeholder {
+    aspect-ratio: 4/3; background: var(--charcoal);
+    border: 1px solid rgba(201,168,76,0.12); border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  .zones-map-placeholder::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(201,168,76,0.06) 0%, transparent 70%);
+  }
+  .map-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.06) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .map-label {
+    position: relative; z-index: 1; text-align: center;
+  }
+  .map-icon { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+  .map-label p { font-size: 0.85rem; color: var(--gray); }
+  .map-label strong { font-family: var(--font-display); font-size: 1.3rem; color: var(--gold); display: block; margin-top: 0.3rem; }
+
+  /* Map dots */
+  .map-dot {
+    position: absolute; width: 10px; height: 10px;
+    background: var(--gold); border-radius: 50%;
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.2);
+    animation: pulse 2s infinite;
+  }
+  .map-dot::before {
+    content: attr(data-name);
+    position: absolute; bottom: 15px; left: 50%; transform: translateX(-50%);
+    white-space: nowrap; background: var(--charcoal);
+    color: var(--gold-light); font-size: 0.65rem; padding: 3px 8px;
+    border-radius: 4px; border: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .zones-list { display: flex; flex-direction: column; gap: 0; }
+  .zone-item {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 1.1rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: var(--transition); cursor: default;
+  }
+  .zone-item:last-child { border-bottom: none; }
+  .zone-item:hover .zone-arrow { color: var(--gold); transform: translateX(4px); }
+  .zone-dot { width: 8px; height: 8px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+  .zone-name { font-size: 0.95rem; font-weight: 500; flex: 1; }
+  .zone-tag {
+    font-size: 0.68rem; background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.2); color: var(--gold);
+    padding: 0.25rem 0.7rem; border-radius: 20px; letter-spacing: 0.08em;
+  }
+  .zone-arrow { color: var(--gray); transition: var(--transition); font-size: 1.1rem; }
+
+  /* ───── TARIFS ───── */
+  #tarifs { background: var(--black); }
+  .tarifs-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem;
+  }
+  .tarif-card {
+    background: var(--charcoal); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px; padding: 2.2rem; transition: var(--transition); position: relative;
+  }
+  .tarif-card.featured {
+    border-color: var(--gold); background: linear-gradient(160deg, var(--charcoal) 0%, rgba(201,168,76,0.08) 100%);
+  }
+  .tarif-card.featured::before {
+    content: 'Populaire'; position: absolute; top: -0.7rem; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: var(--black); font-size: 0.68rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.9rem; border-radius: 20px;
+  }
+  .tarif-card:hover:not(.featured) { border-color: rgba(201,168,76,0.3); transform: translateY(-4px); }
+  .tarif-card.featured:hover { transform: translateY(-4px); }
+  .tarif-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .tarif-type { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; }
+  .tarif-desc { font-size: 0.82rem; color: var(--gray); margin-bottom: 1.5rem; line-height: 1.6; }
+  .tarif-price { font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; color: var(--gold); line-height: 1; }
+  .tarif-price span { font-size: 0.9rem; color: var(--gray); font-family: var(--font-body); font-weight: 400; }
+  .tarif-note { font-size: 0.75rem; color: var(--gray); margin-top: 0.4rem; }
+  .tarif-features { list-style: none; margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; }
+  .tarif-features li { font-size: 0.82rem; color: var(--light-gray); display: flex; align-items: center; gap: 0.6rem; }
+  .tarif-features li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+  .tarif-cta {
+    display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+    margin-top: 2rem; padding: 0.8rem; border-radius: var(--radius);
+    background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.25);
+    color: var(--gold); font-size: 0.85rem; font-weight: 600; text-decoration: none;
+    transition: var(--transition); letter-spacing: 0.05em;
+  }
+  .tarif-cta:hover { background: var(--gold); color: var(--black); }
+  .tarif-card.featured .tarif-cta { background: var(--gold); color: var(--black); }
+  .tarif-card.featured .tarif-cta:hover { background: var(--gold-light); }
+
+  /* ───── TESTIMONIALS ───── */
+  #temoignages { background: var(--deep); }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 4rem;
+  }
+  .testi-card {
+    background: var(--charcoal); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px; padding: 2rem; transition: var(--transition);
+    position: relative;
+  }
+  .testi-card:hover { border-color: rgba(201,168,76,0.2); transform: translateY(-4px); }
+  .testi-stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 1rem; letter-spacing: 0.1em; }
+  .testi-text {
+    font-family: var(--font-display); font-size: 1.15rem; font-style: italic;
+    line-height: 1.6; color: var(--off-white); margin-bottom: 1.5rem;
+  }
+  .testi-author { display: flex; align-items: center; gap: 0.8rem; }
+  .testi-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem; font-weight: 700; color: var(--black); flex-shrink: 0;
+  }
+  .testi-name { font-size: 0.88rem; font-weight: 600; }
+  .testi-role { font-size: 0.74rem; color: var(--gray); }
+  .testi-quote {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    font-family: var(--font-display); font-size: 4rem;
+    color: rgba(201,168,76,0.08); line-height: 1; font-weight: 700;
+  }
+
+  /* ───── CONTACT ───── */
+  #contact { background: var(--black); }
+  .contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: start; }
+  .contact-methods { display: flex; flex-direction: column; gap: 1rem; margin-top: 2.5rem; }
+  .contact-method {
+    display: flex; align-items: center; gap: 1.2rem;
+    padding: 1.2rem 1.5rem; border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px; text-decoration: none; color: var(--white);
+    transition: var(--transition); background: var(--charcoal);
+  }
+  .contact-method:hover { border-color: var(--gold); background: rgba(201,168,76,0.06); transform: translateX(4px); }
+  .contact-method-icon {
+    width: 46px; height: 46px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0;
+  }
+  .cm-whatsapp { background: rgba(37,211,102,0.15); color: #25D366; }
+  .cm-phone { background: rgba(201,168,76,0.15); color: var(--gold); }
+  .cm-email { background: rgba(100,149,237,0.15); color: #6495ED; }
+  .contact-method-text strong { display: block; font-size: 0.92rem; margin-bottom: 0.2rem; }
+  .contact-method-text span { font-size: 0.78rem; color: var(--gray); }
+
+  .map-embed {
+    border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08);
+    height: 380px; background: var(--charcoal);
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .map-embed iframe { width: 100%; height: 100%; border: none; filter: grayscale(1) invert(1); }
+
+  /* ───── FOOTER ───── */
+  footer {
+    background: var(--deep); border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 3rem 5% 2rem;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-brand p { font-size: 0.83rem; color: var(--gray); line-height: 1.8; margin-top: 1rem; max-width: 280px; }
+  .footer-col h4 { font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; font-weight: 500; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-col ul li a { font-size: 0.83rem; color: var(--gray); text-decoration: none; transition: color var(--transition); }
+  .footer-col ul li a:hover { color: var(--gold); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 2rem; }
+  .footer-copy { font-size: 0.78rem; color: var(--gray); }
+  .footer-copy span { color: var(--gold); }
+  .footer-social { display: flex; gap: 0.8rem; }
+  .social-btn {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 0.9rem; color: var(--gray);
+    transition: var(--transition);
+  }
+  .social-btn:hover { background: rgba(201,168,76,0.1); border-color: var(--gold); color: var(--gold); }
+
+  /* ───── FLOATING BUTTONS ───── */
+  .floating-wa {
+    position: fixed; bottom: 1.8rem; right: 1.8rem; z-index: 999;
+    width: 58px; height: 58px; border-radius: 50%;
+    background: #25D366; color: white;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem; text-decoration: none;
+    box-shadow: 0 8px 32px rgba(37,211,102,0.4);
+    transition: var(--transition);
+    animation: float 3s ease-in-out infinite;
+  }
+  .floating-wa:hover { transform: scale(1.1); box-shadow: 0 12px 40px rgba(37,211,102,0.5); }
+  .floating-wa-pulse {
+    position: absolute; inset: -4px; border-radius: 50%;
+    border: 2px solid rgba(37,211,102,0.4); animation: pingPulse 2s infinite;
+  }
+
+  .floating-call {
+    position: fixed; bottom: 1.8rem; left: 1.8rem; z-index: 999;
+    background: var(--gold); color: var(--black);
+    padding: 0.75rem 1.2rem; border-radius: 50px;
+    text-decoration: none; font-size: 0.82rem; font-weight: 700;
+    display: flex; align-items: center; gap: 0.5rem;
+    box-shadow: 0 8px 24px rgba(201,168,76,0.3);
+    transition: var(--transition); letter-spacing: 0.03em;
+  }
+  .floating-call:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  /* ───── ANIMATIONS ───── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeLeft {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(201,168,76,0.4); }
+    50% { opacity: 0.8; box-shadow: 0 0 0 8px rgba(201,168,76,0); }
+  }
+  @keyframes pingPulse {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(1.6); opacity: 0; }
+  }
+
+  /* Scroll reveal */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ───── MOBILE MENU ───── */
+  .mobile-menu {
+    display: none; position: fixed; inset: 0; z-index: 999;
+    background: rgba(10,10,10,0.98); backdrop-filter: blur(20px);
+    flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem;
+  }
+  .mobile-menu.active { display: flex; }
+  .mobile-menu a { font-family: var(--font-display); font-size: 2rem; color: var(--white); text-decoration: none; transition: color var(--transition); }
+  .mobile-menu a:hover { color: var(--gold); }
+  .close-menu { position: absolute; top: 1.5rem; right: 5%; font-size: 1.5rem; cursor: pointer; color: var(--gray); }
+
+  /* ───── RESPONSIVE ───── */
+  @media (max-width: 1024px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .tarifs-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+
+    #accueil { grid-template-columns: 1fr; text-align: center; padding: 7rem 5% 4rem; }
+    .hero-visual { display: none; }
+    .hero-btns { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-subtitle { margin: 0 auto 2.5rem; }
+    .hero-badge { display: inline-flex; }
+
+    .services-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .zones-layout { grid-template-columns: 1fr; }
+    .zones-map-placeholder { display: none; }
+    .tarifs-grid { grid-template-columns: 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .contact-layout { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-bottom { flex-direction: column; gap: 1rem; text-align: center; }
+
+    section { padding: 4rem 5%; }
+    .hero-stats { gap: 1.5rem; }
+  }
+
+  @media (max-width: 480px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .hero-btns { flex-direction: column; align-items: center; }
+    .hero-btns a { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#accueil" class="logo">
+    <span class="logo-icon">🚀</span>
+    DELI<span>FLY</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pourquoi">Pourquoi nous</a></li>
+    <li><a href="#zones">Zones</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
+    <li><a href="#temoignages">Avis</a></li>
+    <li><a href="https://wa.me/212638382002" class="nav-cta">Commander</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="close-menu" id="closeMenu">✕</span>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#pourquoi" onclick="closeMobile()">Pourquoi nous</a>
+  <a href="#zones" onclick="closeMobile()">Zones</a>
+  <a href="#tarifs" onclick="closeMobile()">Tarifs</a>
+  <a href="#temoignages" onclick="closeMobile()">Avis clients</a>
+  <a href="https://wa.me/212638382002" style="color: #25D366; display: flex; align-items: center; gap: 0.5rem;">📱 Commander</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="accueil">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span>Marrakech · 7j/7</span>
+    </div>
+    <h1 class="hero-title">
+      Livraison <em>Rapide</em><br>& Premium à<br>Marrakech
+    </h1>
+    <p class="hero-subtitle">
+      Courses, colis, documents, urgences — livraison express vers hôtels, riads, restaurants, villas et aéroport. Discret, ponctuel, professionnel.
+    </p>
+    <div class="hero-btns">
+      <a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20souhaite%20commander%20une%20livraison." class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 0C5.373 0 0 5.373 0 12c0 2.117.553 4.102 1.523 5.824L.057 23.985l6.304-1.654A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.626 0 11.999 0zm.001 22c-1.83 0-3.532-.498-4.99-1.362l-.358-.213-3.743.982.999-3.648-.233-.375A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Commander via WhatsApp
+      </a>
+      <a href="tel:+212638382002" class="btn-outline">
+        📞 Appeler maintenant
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">30'</div>
+        <div class="stat-label">Délai moyen</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7j/7</div>
+        <div class="stat-label">Disponibilité</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-visual-inner">
+      <div class="hero-main-card">
+        <div class="delivery-illustration">
+          <!-- SVG Delivery Illustration -->
+          <svg class="delivery-svg" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg">
+            <!-- Road -->
+            <rect x="0" y="260" width="480" height="100" fill="#1a1a1a" rx="0"/>
+            <rect x="0" y="255" width="480" height="8" fill="#2a2a2a" rx="0"/>
+            <!-- Road lines -->
+            <rect x="60" y="290" width="60" height="6" fill="#3a3a3a" rx="3"/>
+            <rect x="180" y="290" width="60" height="6" fill="#3a3a3a" rx="3"/>
+            <rect x="300" y="290" width="60" height="6" fill="#3a3a3a" rx="3"/>
+            <rect x="420" y="290" width="60" height="6" fill="#3a3a3a" rx="3"/>
+
+            <!-- Van body -->
+            <rect x="60" y="185" width="280" height="80" fill="#252525" rx="8"/>
+            <rect x="60" y="195" width="90" height="68" fill="#1e1e1e" rx="6"/>
+            <!-- Windows -->
+            <rect x="70" y="200" width="70" height="45" fill="#0d1a2e" rx="4" opacity="0.9"/>
+            <!-- Gold trim -->
+            <rect x="60" y="185" width="280" height="4" fill="#C9A84C" rx="2"/>
+            <rect x="60" y="261" width="280" height="4" fill="#C9A84C" rx="2"/>
+
+            <!-- Windshield reflection -->
+            <rect x="73" y="203" width="20" height="10" fill="rgba(201,168,76,0.2)" rx="2"/>
+
+            <!-- Van side panel -->
+            <rect x="160" y="200" width="170" height="55" fill="#1e1e1e" rx="4"/>
+            <text x="245" y="232" text-anchor="middle" font-family="serif" font-size="18" font-weight="700" fill="#C9A84C" letter-spacing="2">DELIFLY</text>
+
+            <!-- Wheels -->
+            <circle cx="120" cy="268" r="22" fill="#111" stroke="#C9A84C" stroke-width="3"/>
+            <circle cx="120" cy="268" r="10" fill="#1e1e1e" stroke="#C9A84C" stroke-width="2"/>
+            <circle cx="290" cy="268" r="22" fill="#111" stroke="#C9A84C" stroke-width="3"/>
+            <circle cx="290" cy="268" r="10" fill="#1e1e1e" stroke="#C9A84C" stroke-width="2"/>
+
+            <!-- Headlight -->
+            <ellipse cx="340" cy="215" rx="8" ry="5" fill="#FFF9E6" opacity="0.9"/>
+            <path d="M 340 215 L 390 200 L 390 230 Z" fill="rgba(255,249,230,0.04)"/>
+
+            <!-- Packages on top conceptual -->
+            <rect x="170" y="158" width="50" height="30" fill="#252525" rx="4" stroke="#C9A84C" stroke-width="1"/>
+            <rect x="228" y="162" width="40" height="26" fill="#252525" rx="4" stroke="#C9A84C" stroke-width="1" opacity="0.7"/>
+            <!-- Ribbon -->
+            <line x1="195" y1="158" x2="195" y2="188" stroke="#C9A84C" stroke-width="1.5"/>
+            <line x1="170" y1="173" x2="220" y2="173" stroke="#C9A84C" stroke-width="1.5"/>
+
+            <!-- Speed lines -->
+            <line x1="10" y1="210" x2="50" y2="210" stroke="#C9A84C" stroke-width="2" stroke-dasharray="4,6" opacity="0.5"/>
+            <line x1="20" y1="225" x2="48" y2="225" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="3,5" opacity="0.3"/>
+            <line x1="5" y1="240" x2="44" y2="240" stroke="#C9A84C" stroke-width="1" stroke-dasharray="3,8" opacity="0.2"/>
+
+            <!-- Location pin -->
+            <circle cx="420" cy="130" r="28" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="1"/>
+            <path d="M420 110 C407 110 397 120 397 133 C397 150 420 165 420 165 C420 165 443 150 443 133 C443 120 433 110 420 110Z" fill="#C9A84C"/>
+            <circle cx="420" cy="132" r="8" fill="#0a0a0a"/>
+
+            <!-- Stars / sparkles -->
+            <text x="30" y="170" font-size="14" fill="#C9A84C" opacity="0.6">✦</text>
+            <text x="400" y="80" font-size="10" fill="#C9A84C" opacity="0.4">✦</text>
+            <text x="350" y="160" font-size="8" fill="#C9A84C" opacity="0.3">✦</text>
+          </svg>
+        </div>
+        <div class="tracking-info">
+          <div class="tracking-dot"></div>
+          <div class="tracking-text">
+            <strong>En route vers vous</strong>
+            <span>Guéliz → Palmeraie • Marrakech</span>
+          </div>
+          <div class="tracking-time">18 min</div>
+        </div>
+      </div>
+      <div class="floating-badge fb-1">⚡ Express</div>
+      <div class="floating-badge fb-2">✓ Livré</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── SERVICES ─── -->
+<section id="services">
+  <div class="services-header">
+    <div>
+      <p class="section-label">Ce que nous faisons</p>
+      <h2 class="section-title reveal">Nos <em>Services</em><br>de Livraison</h2>
+    </div>
+    <div>
+      <p class="section-sub reveal">Du colis urgent au service VIP, Delifly couvre tous vos besoins de livraison à Marrakech avec efficacité et discrétion.</p>
+    </div>
+  </div>
+
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-icon">⚡</div>
+      <div class="service-name">Livraison Express</div>
+      <p class="service-desc">Livraison en ville en 30 à 60 minutes. Idéal pour documents urgents, courses et petits colis.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏨</div>
+      <div class="service-name">Hôtels & Riads</div>
+      <p class="service-desc">Service dédié aux hôtels, riads et maisons d'hôtes. Discret, ponctuel, en accord avec vos standards.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✈️</div>
+      <div class="service-name">Aéroport & Gare</div>
+      <p class="service-desc">Transferts et livraisons depuis/vers l'aéroport Menara et la gare de Marrakech. Suivi garanti.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛒</div>
+      <div class="service-name">Courses Personnalisées</div>
+      <p class="service-desc">Pharmacie, supermarché, épicerie fine, marché… Vous commandez, on livre à votre porte.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <div class="service-name">Livraison Entreprises</div>
+      <p class="service-desc">Coursier régulier pour professionnels, contrats, documents officiels et envois B2B.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💎</div>
+      <div class="service-name">Service VIP Discret</div>
+      <p class="service-desc">Livraison confidentielle pour clients premium. Totale discrétion, ponctualité absolue.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── POURQUOI ─── -->
+<section id="pourquoi">
+  <div class="text-center">
+    <p class="section-label reveal">Nos engagements</p>
+    <h2 class="section-title reveal">Pourquoi choisir <em>Delifly</em></h2>
+    <p class="section-sub reveal">Des valeurs simples, une exécution parfaite. C'est ce qui nous distingue à Marrakech.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item reveal">
+      <div class="why-number">01</div>
+      <div class="why-title">⚡ Ultra Rapide</div>
+      <p class="why-desc">Délai moyen de 30 minutes en ville. Nous optimisons chaque trajet pour vous livrer le plus vite possible.</p>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-number">02</div>
+      <div class="why-title">👔 Professionnel</div>
+      <p class="why-desc">Livreurs en tenue, attitude irréprochable. Votre image et la nôtre, c'est la même chose.</p>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-number">03</div>
+      <div class="why-title">🕐 7j/7 Disponible</div>
+      <p class="why-desc">Jours fériés, week-ends, soirées — nous sommes là quand vous avez besoin de nous.</p>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-number">04</div>
+      <div class="why-title">⏱️ Ponctuel</div>
+      <p class="why-desc">Le respect du temps est sacré. Nous livrons à l'heure prévue, sans excuse et sans retard.</p>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-number">05</div>
+      <div class="why-title">✨ Service Premium</div>
+      <p class="why-desc">Emballage soigné, communication claire, suivi en temps réel. Le luxe dans chaque livraison.</p>
+    </div>
+    <div class="why-item reveal">
+      <div class="why-number">06</div>
+      <div class="why-title">💬 Support WhatsApp</div>
+      <p class="why-desc">Réponse immédiate sur WhatsApp. Pas d'attente, pas de robot — une personne réelle à votre service.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── ZONES ─── -->
+<section id="zones" style="background: var(--deep);">
+  <div class="zones-layout">
+    <div>
+      <p class="section-label reveal">Couverture géographique</p>
+      <h2 class="section-title reveal">Zones <em>Desservies</em></h2>
+      <p class="section-sub reveal" style="margin-bottom: 2.5rem;">Nous couvrons l'ensemble de la ville de Marrakech et ses périphéries, des palaces aux villas privées.</p>
+      <div class="zones-list reveal">
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Marrakech Centre (Médina)</span>
+          <span class="zone-tag">Express</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Guéliz</span>
+          <span class="zone-tag">Express</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Hivernage</span>
+          <span class="zone-tag">VIP</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Palmeraie</span>
+          <span class="zone-tag">VIP</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Route Ourika</span>
+          <span class="zone-tag">Premium</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Targa</span>
+          <span class="zone-tag">Express</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Route Casablanca</span>
+          <span class="zone-tag">Express</span>
+          <span class="zone-arrow">→</span>
+        </div>
+        <div class="zone-item">
+          <div class="zone-dot"></div>
+          <span class="zone-name">Resorts & Villas Privées</span>
+          <span class="zone-tag">VIP</span>
+          <span class="zone-arrow">→</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="zones-map-placeholder reveal">
+      <div class="map-grid"></div>
+      <!-- Dots representing zones -->
+      <div class="map-dot" data-name="Médina" style="top:48%;left:52%"></div>
+      <div class="map-dot" data-name="Guéliz" style="top:38%;left:38%;animation-delay:0.3s"></div>
+      <div class="map-dot" data-name="Hivernage" style="top:52%;left:42%;animation-delay:0.6s"></div>
+      <div class="map-dot" data-name="Palmeraie" style="top:28%;left:62%;animation-delay:0.9s"></div>
+      <div class="map-dot" data-name="Targa" style="top:60%;left:30%;animation-delay:1.2s"></div>
+      <div class="map-dot" data-name="R. Ourika" style="top:70%;left:58%;animation-delay:1.5s"></div>
+      <div class="map-label">
+        <span class="map-icon">🗺️</span>
+        <strong>Marrakech</strong>
+        <p>Couverture totale de la ville</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── TARIFS ─── -->
+<section id="tarifs">
+  <div class="text-center">
+    <p class="section-label reveal">Transparence totale</p>
+    <h2 class="section-title reveal">Nos <em>Tarifs</em></h2>
+    <p class="section-sub reveal">Des prix justes et transparents. Pour un devis rapide et précis, contactez-nous sur WhatsApp.</p>
+  </div>
+  <div class="tarifs-grid">
+    <div class="tarif-card reveal">
+      <div class="tarif-icon">📦</div>
+      <div class="tarif-type">Livraison Simple</div>
+      <p class="tarif-desc">Colis, documents, petits achats. Livraison rapide en ville.</p>
+      <div class="tarif-price">30 <span>DH</span></div>
+      <p class="tarif-note">à partir de · en ville</p>
+      <ul class="tarif-features">
+        <li>Livraison en 30-60 min</li>
+        <li>Suivi WhatsApp inclus</li>
+        <li>Disponible 7j/7</li>
+      </ul>
+      <a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20voudrais%20un%20devis%20pour%20une%20livraison%20simple." class="tarif-cta">Demander un devis →</a>
+    </div>
+
+    <div class="tarif-card featured reveal">
+      <div class="tarif-icon">⚡</div>
+      <div class="tarif-type">Express & Hôtels</div>
+      <p class="tarif-desc">Livraison urgente ou vers hôtels, riads et établissements premium.</p>
+      <div class="tarif-price">60 <span>DH</span></div>
+      <p class="tarif-note">à partir de · livraison premium</p>
+      <ul class="tarif-features">
+        <li>Priorité absolue</li>
+        <li>Livreur en tenue</li>
+        <li>Ponctualité garantie</li>
+        <li>Discrétion totale</li>
+      </ul>
+      <a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20voudrais%20un%20devis%20pour%20une%20livraison%20express." class="tarif-cta">Commander maintenant →</a>
+    </div>
+
+    <div class="tarif-card reveal">
+      <div class="tarif-icon">💎</div>
+      <div class="tarif-type">VIP & Entreprises</div>
+      <p class="tarif-desc">Contrats pro, aéroport, clients VIP. Tarif sur devis selon volume.</p>
+      <div class="tarif-price">Sur <span>devis</span></div>
+      <p class="tarif-note">personnalisé · contrat possible</p>
+      <ul class="tarif-features">
+        <li>Tarif mensuel négocié</li>
+        <li>Livreur dédié</li>
+        <li>Facturation professionnelle</li>
+      </ul>
+      <a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20représente%20une%20entreprise%20et%20souhaite%20un%20devis%20pro." class="tarif-cta">Nous contacter →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── TÉMOIGNAGES ─── -->
+<section id="temoignages" style="background: var(--deep);">
+  <div class="text-center">
+    <p class="section-label reveal">Ils nous font confiance</p>
+    <h2 class="section-title reveal">Avis de nos <em>Clients</em></h2>
+    <p class="section-sub reveal">Des centaines de clients satisfaits à Marrakech. Voici ce qu'ils disent de nous.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Très rapide et sérieux. J'ai commandé des médicaments depuis la pharmacie, livré en 25 minutes. Service impeccable.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">KA</div>
+        <div>
+          <div class="testi-name">Karim A.</div>
+          <div class="testi-role">Guéliz, Marrakech</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Service impeccable. Nous utilisons Delifly pour les livraisons de notre riad depuis 6 mois. Toujours à l'heure, toujours discret.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">SR</div>
+        <div>
+          <div class="testi-name">Sophie R.</div>
+          <div class="testi-role">Directrice, Riad Médina</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Je recommande fortement. Livraison urgente à l'aéroport, 20 minutes chrono. Professionnel et rassurant du début à la fin.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">MB</div>
+        <div>
+          <div class="testi-name">Mohammed B.</div>
+          <div class="testi-role">Chef d'entreprise, Palmeraie</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Parfait pour nos besoins d'hôtel. Le livreur est présentable, poli et connaît parfaitement la ville. On ne change plus.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">LM</div>
+        <div>
+          <div class="testi-name">Leila M.</div>
+          <div class="testi-role">Manager, Hôtel Hivernage</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Commande facile via WhatsApp, paiement simple, livraison en temps record. C'est exactement ce dont Marrakech avait besoin.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">YC</div>
+        <div>
+          <div class="testi-name">Youssef C.</div>
+          <div class="testi-role">Entrepreneur, Targa</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Un service de livraison digne d'une grande ville. Ils ont livré mes documents notariés à temps, sans aucun accroc. Merci Delifly !</p>
+      <div class="testi-author">
+        <div class="testi-avatar">NB</div>
+        <div>
+          <div class="testi-name">Nadia B.</div>
+          <div class="testi-role">Avocate, Centre-Ville</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="contact-layout">
+    <div>
+      <p class="section-label reveal">Contactez-nous</p>
+      <h2 class="section-title reveal">Prêt à <em>commander</em><br>votre livraison ?</h2>
+      <p class="section-sub reveal" style="margin-bottom: 0;">Réponse immédiate sur WhatsApp. Disponible tous les jours, de tôt le matin jusqu'en soirée.</p>
+
+      <div class="contact-methods reveal">
+        <a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20souhaite%20commander%20une%20livraison." class="contact-method">
+          <div class="contact-method-icon cm-whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 0C5.373 0 0 5.373 0 12c0 2.117.553 4.102 1.523 5.824L.057 23.985l6.304-1.654A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.626 0 11.999 0zm.001 22c-1.83 0-3.532-.498-4.99-1.362l-.358-.213-3.743.982.999-3.648-.233-.375A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </div>
+          <div class="contact-method-text">
+            <strong>WhatsApp</strong>
+            <span>+212 638 382 002 · Réponse immédiate</span>
+          </div>
+          <span style="color: var(--gray); margin-left: auto;">→</span>
+        </a>
+
+        <a href="tel:+212638382002" class="contact-method">
+          <div class="contact-method-icon cm-phone">📞</div>
+          <div class="contact-method-text">
+            <strong>Appel Direct</strong>
+            <span>+212 638 382 002 · 7j/7</span>
+          </div>
+          <span style="color: var(--gray); margin-left: auto;">→</span>
+        </a>
+
+        <a href="mailto:contact@delifly.ma" class="contact-method">
+          <div class="contact-method-icon cm-email">✉️</div>
+          <div class="contact-method-text">
+            <strong>Email</strong>
+            <span>contact@delifly.ma · Réponse sous 2h</span>
+          </div>
+          <span style="color: var(--gray); margin-left: auto;">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-embed reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108703.01837937534!2d-8.063655!3d31.628674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdafee8d96179e51%3A0x5950b6534f87adb8!2sMarrakesh%2C%20Morocco!5e0!3m2!1sfr!2sfr!4v1710000000000!5m2!1sfr!2sfr"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Delifly Marrakech">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#accueil" class="logo" style="display: inline-flex;">
+        <span class="logo-icon">🚀</span>
+        DELI<span>FLY</span>
+      </a>
+      <p>Service de livraison express et premium à Marrakech. Rapide, fiable et disponible 7 jours sur 7 pour tous vos besoins.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Livraison Express</a></li>
+        <li><a href="#services">Hôtels & Riads</a></li>
+        <li><a href="#services">Aéroport & Gare</a></li>
+        <li><a href="#services">Courses Perso.</a></li>
+        <li><a href="#services">Service VIP</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Zones</h4>
+      <ul>
+        <li><a href="#zones">Médina</a></li>
+        <li><a href="#zones">Guéliz</a></li>
+        <li><a href="#zones">Hivernage</a></li>
+        <li><a href="#zones">Palmeraie</a></li>
+        <li><a href="#zones">Route Ourika</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+212638382002">+212 638 382 002</a></li>
+        <li><a href="https://wa.me/212638382002">WhatsApp Direct</a></li>
+        <li><a href="mailto:contact@delifly.ma">contact@delifly.ma</a></li>
+        <li><a href="#zones">Marrakech, Maroc</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2024 <span>DELIFLY</span> · Marrakech, Maroc · Tous droits réservés</p>
+    <div class="footer-social">
+      <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+      <a href="https://wa.me/212638382002" class="social-btn" aria-label="WhatsApp">💬</a>
+      <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── FLOATING BUTTONS ─── -->
+<a href="https://wa.me/212638382002?text=Bonjour%20Delifly%2C%20je%20souhaite%20commander%20une%20livraison." class="floating-wa" aria-label="WhatsApp Delifly">
+  <div class="floating-wa-pulse"></div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 0C5.373 0 0 5.373 0 12c0 2.117.553 4.102 1.523 5.824L.057 23.985l6.304-1.654A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.626 0 11.999 0zm.001 22c-1.83 0-3.532-.498-4.99-1.362l-.358-.213-3.743.982.999-3.648-.233-.375A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+</a>
+
+<a href="tel:+212638382002" class="floating-call" aria-label="Appeler Delifly">
+  📞 0638 382 002
+</a>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Mobile menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeMenu = document.getElementById('closeMenu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.add('active'));
+  closeMenu.addEventListener('click', closeMobile);
+  function closeMobile() { mobileMenu.classList.remove('active'); }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Smooth anchor scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+</body>
+</html>
